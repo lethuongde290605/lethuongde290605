@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Le Thuong De! 👋
 
-<!--
-**lethuongde290605/lethuongde290605** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student in Artificial Intelligence  
+🌏 From Vietnam  
+📍 Currently studying at HCMUS - VNUHCM  
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m an aspiring researcher exploring the fascinating world of **Artificial Intelligence** and its real-world applications.  
+Right now, I’m building solid foundations in AI, especially **Large Language Models (LLMs)**, and actively participating in a **scientific research project with my professor**.  
+
+Besides AI, I also have some hands-on experience with **Blockchain technology**, which gives me a broader perspective on how emerging technologies can connect and create value.  
+
+I’m particularly interested in:  
+- Machine Learning and Deep Learning  
+- Natural Language Processing & Large Language Models  
+- Blockchain and its intersection with AI  
+
+---
+
+## 🌱 What I'm Learning
+Currently, I’m honing my skills in:  
+- Data preprocessing and feature engineering  
+- Training and evaluating machine learning models  
+- Understanding and experimenting with LLMs  
+- Research methods in AI  
+
+---
+
+## 🤝 Let’s Collaborate!
+I’m open to collaboration on:  
+- Learning opportunities – sharing knowledge and insights on AI, LLMs, or Blockchain  
+- Research projects – tackling academic or practical problems in AI together  
+
+---
+
+## 📫 How to Reach Me
+- **Email**: lethd@example.com  
+- **GitHub**: [your-username](https://github.com/your-username)  
+- **LinkedIn**: [Your LinkedIn Profile]  
+- **Facebook**: [Your Facebook Profile]  
+
+---
+
+✨ Let’s learn, build, and innovate together in AI & beyond! 🚀
