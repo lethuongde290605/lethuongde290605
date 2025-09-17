@@ -1,7 +1,7 @@
 # Hi, I'm Le Thuong De! 👋
 
-🎓 Student in Artificial Intelligence  
-🌏 From Vietnam  
+🎓 Student in Computer Science
+🌏 From Quang Tri
 📍 Currently studying at HCMUS - VNUHCM  
 
 ## About Me
