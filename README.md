@@ -37,8 +37,8 @@ I’m open to collaboration on:
 ## 📫 How to Reach Me
 - **Email**: lethuongde290605@gmail.com  
 - **GitHub**: [lethuongde290605](https://github.com/your-username)  
-- **LinkedIn**: [Your LinkedIn Profile]  
-- **Facebook**: [Your Facebook Profile](https://www.facebook.com/ImDees.lt/)
+- **LinkedIn**: [imdees.lt](https://www.linkedin.com/in/th%C6%B0%E1%BB%A3ng-%C4%91%E1%BA%BF-l%C3%AA-a64b7b31a/)
+- **Facebook**: [imdees.lt](https://www.facebook.com/ImDees.lt/)
 
 ---
 
