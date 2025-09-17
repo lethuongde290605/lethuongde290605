@@ -35,10 +35,10 @@ I’m open to collaboration on:
 ---
 
 ## 📫 How to Reach Me
-- **Email**: lethd@example.com  
-- **GitHub**: [your-username](https://github.com/your-username)  
+- **Email**: lethuongde290605@gmail.com  
+- **GitHub**: [lethuongde290605](https://github.com/your-username)  
 - **LinkedIn**: [Your LinkedIn Profile]  
-- **Facebook**: [Your Facebook Profile]  
+- **Facebook**: [Your Facebook Profile](https://www.facebook.com/ImDees.lt/)
 
 ---
 
