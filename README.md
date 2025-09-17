@@ -1,7 +1,7 @@
 # Hi, I'm Le Thuong De! 👋
 
-🎓 Student in Computer Science
-🌏 From Quang Tri
+🎓 Student in Computer Science 
+🌏 From Quang Tri 
 📍 Currently studying at HCMUS - VNUHCM  
 
 ## About Me
@@ -14,7 +14,7 @@ Besides AI, I also have some hands-on experience with **Blockchain technology**,
 I’m particularly interested in:  
 - Machine Learning and Deep Learning  
 - Natural Language Processing & Large Language Models  
-- Blockchain and its intersection with AI  
+- Blockchain 
 
 ---
 
